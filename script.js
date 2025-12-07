@@ -26,7 +26,8 @@ document.addEventListener('DOMContentLoaded', function() {
         // Create the remove button
         const removeButton = document.createElement('button');
         removeButton.textContent = "Remove";
-        removeButton.className = 'remove-btn';
+        // 🌟 UPDATED: Using classList.add() as requested
+        removeButton.classList.add('remove-btn'); 
 
         // Assign an onclick event to the remove button
         removeButton.onclick = function() {
@@ -55,10 +56,4 @@ document.addEventListener('DOMContentLoaded', function() {
             addTask();
         }
     });
-    
-    // Note: The instruction "Invoke the addTask function on DOMContentLoaded" 
-    // seems incorrect for a to-do list (it would add an empty task on load).
-    // The previous instructions cover the necessary event handlers.
-    // If absolutely required, uncomment the line below, but it's not standard practice.
-    // addTask(); 
 });
